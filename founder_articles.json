@@ -1,5 +1,23 @@
 [
     {
+        "title": "Contra Scott on SURA",
+        "url": "https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html",
+        "founder_name": "Vitalik Buterin",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1795930061.9290018,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
+        "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+        "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1795930062.2074037,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
         "title": "A shallow dive into open-source chip design",
         "url": "https://vitalik.ca/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
         "founder_name": "Vitalik Buterin",
@@ -248,24 +266,6 @@
         "founder_name": "Lenny Rachitsky",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
         "timestamp": 1792897373.3915305,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "Claude Duet is beautiful. I still forgot to use it",
-        "url": "https://www.lennysnewsletter.com/p/claude-duet-is-beautiful-i-still",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1792638528.5880065,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "🎙️ How I AI: Meta Muse Wonder + How Brooke Lacey is scaling video with AI",
-        "url": "https://www.lennysnewsletter.com/p/how-i-ai-meta-muse-wonder-how-brooke",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1792466105.5291843,
         "snippet": "New insight for your founder journey.",
         "summary": "Read the full article to learn more."
     }
