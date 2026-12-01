@@ -1,5 +1,23 @@
 [
     {
+        "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+        "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1796133870.691087,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
+        "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+        "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1796133870.6910942,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
         "title": "Coding is solved—now what do we do? | Simon Willison",
         "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
         "founder_name": "Lenny Rachitsky",
@@ -248,24 +266,6 @@
         "founder_name": "Lenny Rachitsky",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
         "timestamp": 1793072051.8378022,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "Why Reddit built its own AI prototyping tool | Blair Metcalf",
-        "url": "https://www.lennysnewsletter.com/p/why-reddit-built-its-own-ai-prototyping",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1793072051.8378084,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)",
-        "url": "https://www.lennysnewsletter.com/p/an-86-minute-guide-to-finding-pmf",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1792983740.056178,
         "snippet": "New insight for your founder journey.",
         "summary": "Read the full article to learn more."
     }
