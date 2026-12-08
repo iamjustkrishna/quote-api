@@ -1,5 +1,23 @@
 [
     {
+        "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+        "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1796722921.3180857,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
+        "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+        "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1796722921.318093,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
         "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
         "url": "https://vitalik.ca/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
         "founder_name": "Vitalik Buterin",
@@ -248,24 +266,6 @@
         "founder_name": "Lenny Rachitsky",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
         "timestamp": 1793682725.3893645,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "How Figma’s PMs actually use AI every day | Ezra Mechaber (PM, Figma)",
-        "url": "https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1793682725.3893714,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "How a 19-year-old intern built the growth engine behind this $2B AI company | Hector Serrano",
-        "url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1793592757.3754075,
         "snippet": "New insight for your founder journey.",
         "summary": "Read the full article to learn more."
     }
