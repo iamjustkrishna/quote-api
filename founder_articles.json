@@ -1,5 +1,14 @@
 [
     {
+        "title": "I want your feedback",
+        "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+        "founder_name": "Lenny Rachitsky",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+        "timestamp": 1797418544.8965638,
+        "snippet": "New insight for your founder journey.",
+        "summary": "Read the full article to learn more."
+    },
+    {
         "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
         "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
         "founder_name": "Lenny Rachitsky",
@@ -257,15 +266,6 @@
         "founder_name": "Lenny Rachitsky",
         "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
         "timestamp": 1794717608.3506398,
-        "snippet": "New insight for your founder journey.",
-        "summary": "Read the full article to learn more."
-    },
-    {
-        "title": "Claude Code + Obsidian: My family’s AI brain | Scott Farrar",
-        "url": "https://www.lennysnewsletter.com/p/claude-code-obsidian-my-familys-ai",
-        "founder_name": "Lenny Rachitsky",
-        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-        "timestamp": 1794461890.2022755,
         "snippet": "New insight for your founder journey.",
         "summary": "Read the full article to learn more."
     }
